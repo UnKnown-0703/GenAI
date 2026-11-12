@@ -1,2 +1,4 @@
-google-genai
+pytest
 python-dotenv
+google-genai
+requests
