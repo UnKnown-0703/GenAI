@@ -1,7 +1,6 @@
-.env
 .venv/
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
+.env
 .pytest_cache/
+release_v0.1_results.json
