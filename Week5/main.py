@@ -1,7 +1,4 @@
-"""
-Main Application — Token Economics & Rate-Limit Budgeting
-Week 5: Skilling Session — Pre-Build AI Feature Budgeting
-"""
+
 
 import json
 import os

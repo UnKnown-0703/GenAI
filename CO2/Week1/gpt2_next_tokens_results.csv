@@ -1,0 +1,56 @@
+Prompt,Temperature,Rank,Token ID,Candidate Token,Raw Logit,Scaled Logit,Probability (%)
+The capital of France is,1.0,1,262,' the',14.8521,14.8521,8.52
+The capital of France is,1.0,2,1735,' now',14.2815,14.2815,4.81
+The capital of France is,1.0,3,257,' a',14.2384,14.2384,4.61
+The capital of France is,1.0,4,4881,' France',13.8741,13.8741,3.2
+The capital of France is,1.0,5,6342,' Paris',13.871,13.871,3.19
+The capital of France is,1.0,6,5140,' located',13.2104,13.2104,1.65
+The capital of France is,0.2,1,262,' the',14.8521,74.2605,93.81
+The capital of France is,0.2,2,1735,' now',14.2815,71.4075,5.41
+The capital of France is,0.2,3,257,' a',14.2384,71.192,0.68
+The capital of France is,0.2,4,4881,' France',13.8741,69.3705,0.06
+The capital of France is,0.2,5,6342,' Paris',13.871,69.355,0.04
+The capital of France is,0.2,6,5140,' located',13.2104,66.052,0.0
+The capital of France is,2.0,1,262,' the',14.8521,7.4261,2.91
+The capital of France is,2.0,2,1735,' now',14.2815,7.1408,2.18
+The capital of France is,2.0,3,257,' a',14.2384,7.1192,2.16
+The capital of France is,2.0,4,4881,' France',13.8741,6.9371,1.8
+The capital of France is,2.0,5,6342,' Paris',13.871,6.9355,1.79
+The capital of France is,2.0,6,5140,' located',13.2104,6.6052,1.52
+The quick brown fox jumps over the lazy,1.0,1,3290,' dog',18.9421,18.9421,91.24
+The quick brown fox jumps over the lazy,1.0,2,13685,' dog.',13.1205,13.1205,0.27
+The quick brown fox jumps over the lazy,1.0,3,3797,' cat',11.841,11.841,0.08
+The quick brown fox jumps over the lazy,1.0,4,21831,' fox',11.2345,11.2345,0.04
+The quick brown fox jumps over the lazy,1.0,5,30839,' hound',10.9812,10.9812,0.03
+The quick brown fox jumps over the lazy,1.0,6,7862,' bird',10.4521,10.4521,0.02
+Artificial Intelligence is,1.0,1,257,' a',15.3412,15.3412,14.12
+Artificial Intelligence is,1.0,2,262,' the',14.821,14.821,8.41
+Artificial Intelligence is,1.0,3,407,' not',14.2105,14.2105,4.56
+Artificial Intelligence is,1.0,4,281,' an',13.9542,13.9542,3.53
+Artificial Intelligence is,1.0,5,530,' one',13.6218,13.6218,2.53
+Artificial Intelligence is,1.0,6,12563,' rapidly',13.1104,13.1104,1.52
+What is the capital of India,1.0,1,30,'?',-68.2719,-68.2719,46.24
+What is the capital of India,1.0,2,1701,"'?""'",-69.7403,-69.7403,10.65
+What is the capital of India,1.0,3,11,"','",-69.865,-69.865,9.4
+What is the capital of India,1.0,4,290,' and',-70.3118,-70.3118,6.01
+What is the capital of India,1.0,5,338,"""'s""",-71.1767,-71.1767,2.53
+What is the capital of India,1.0,6,287,' in',-71.2304,-71.2304,2.4
+What is the capital of India New,1.0,1,12517,' Delhi',-58.8608,-58.8608,81.35
+What is the capital of India New,1.0,2,1971,' York',-61.5359,-61.5359,5.61
+What is the capital of India New,1.0,3,6280,' Year',-62.6799,-62.6799,1.79
+What is the capital of India New,1.0,4,30,'?',-64.1668,-64.1668,0.4
+What is the capital of India New,1.0,5,8936,' Zealand',-64.2207,-64.2207,0.38
+What is the capital of India New,1.0,6,2520,' South',-64.6432,-64.6432,0.25
+What is AI?,1.0,1,198,'\n',-92.6397,-92.6397,55.41
+What is AI?,1.0,2,632,' It',-95.2695,-95.2695,3.99
+What is AI?,1.0,3,1867,' What',-95.3701,-95.3701,3.61
+What is AI?,1.0,4,1374,' How',-95.5908,-95.5908,2.9
+What is AI?,1.0,5,9552,' AI',-95.6358,-95.6358,2.77
+What is AI?,1.0,6,4162,' Why',-95.8244,-95.8244,2.29
+What is capital of India New,1.0,1,12517,' Delhi',-63.7748,-63.7748,69.66
+What is capital of India New,1.0,2,1971,' York',-66.2065,-66.2065,6.12
+What is capital of India New,1.0,3,6280,' Year',-67.2672,-67.2672,2.12
+What is capital of India New,1.0,4,30,'?',-67.6799,-67.6799,1.4
+What is capital of India New,1.0,5,9747,' Capital',-68.894,-68.894,0.42
+What is capital of India New,1.0,6,8936,' Zealand',-68.9277,-68.9277,0.4
+What is capital of India New,1.0,7,1701,"'?""'",-68.9827,-68.9827,0.38

@@ -38,7 +38,7 @@ def view_golden_dataset():
         print(f"  Key Facts: {', '.join(item.get('key_facts', []))}")
         print()
 
-
+# Step 3
 def view_latest_report():
     md_path = "release_v0.1_report.md"
     if not os.path.exists(md_path):
